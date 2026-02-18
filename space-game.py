@@ -7,7 +7,7 @@ import os
 pygame.init()
 coin = pygame.image.load(os.path.join(os.path.dirname(__file__), "coin.png"))
 mob = pygame.image.load(os.path.join(os.path.dirname(__file__), "enemy.png"))
-pygame.display.set_caption("Space Ghost's Coins")
+pygame.display.set_caption("Coin Space Game with Evil Ghosts")
 pygame.display.set_icon(coin)
 width = 1200
 width_center = int(width/2)
